@@ -1,0 +1,44 @@
+body{
+    background: linear-gradient(150deg,  rgba(250, 250, 0 , 0.2)100%);
+}
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+    box-shadow: 0 300px, 10px rgba(0,0,0,0.2);
+    flex-basis: 0;
+}
+.v{
+    background-color: greenyellow;
+     box-shadow: 0 30px 10px rgba(0,0,0,0.2);
+     backdrop-filter: blur(15px);
+     order: 1;
+     flex-wrap: 1;
+     flex-shrink: 0; /*la taille de l'element reste intacte*/
+     flex-basis: auto; /* remplace temporairement la valeur de width (la taile de base de l'element avant que l'espace soit repartit)*/
+     align-self:flex-start; /* (auto, start, end, )*/
+}
+.bleu{
+    background-color: blue;
+      box-shadow: 0 30px 10px rgba(0,0,0,0.2);
+     backdrop-filter: blur(15px);
+}
+.w{
+    background-color: white;
+      box-shadow: 0 30px 10px rgba(0,0,0,0.2);
+     backdrop-filter: blur(15px);
+}
+.g{
+    background-color: gray;
+      box-shadow: 0 30px 10px rgba(0,0,0,0.2);
+     backdrop-filter: blur(15px);
+}
+.p{
+    background-color: aqua;
+      box-shadow: 0 30px 10px rgba(0,0,0,0.2);
+     backdrop-filter: blur(15px);
+}
+.container{
+display: flex;
+align-items: center
+}

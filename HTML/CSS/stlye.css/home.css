@@ -1,0 +1,50 @@
+p{
+    background-color: blueviolet;
+}
+body{
+    padding: 20px;
+    margin-bottom: auto;
+    line-height: 1.5;
+    background-color: lightgray;
+    border: solid black;
+    border-radius: 20px;
+}
+h1{
+    color: yellow;
+}
+.about{
+    color: green;
+}
+#about{
+    color: rgb(250, 200, 55);
+}
+form{
+    border-radius: 20px;
+    width: 300px;
+    padding: 20px;
+    border-radius: 10px;
+   border: solid red;
+   background-color: white;
+}
+img{
+    padding: 20px;
+    background-color:white;
+    border-radius: 10px;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+input{
+    width: auto;
+    border-radius: 5px;
+    border-left: none;
+    border-right:none;
+    border-top: none;
+}
+button{
+    background-color: blue;
+    color: white;
+    border: solid gray;
+    border:none;
+    cursor: pointer;
+    text-transform:uppercase;
+}

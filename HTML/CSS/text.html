@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+        background:linear-gradient(360deg, #667eea 0%, #764ba2 100%);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        color: white;
+    }
+    #card{
+        background-color: rgba(250,250,250,0.1);
+        padding: 40px;
+        border-radius: 20px;
+        backdrop-filter: blur(15px);
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        width: 300px;
+    }
+    .profile-img{
+        height: 100px;
+        width: 100px;
+        border-radius: 50%;
+        border: 3px solid white;
+        margin-bottom: 20px;
+    }
+    .btn{
+        display: block;
+        background: white;
+        color:#764ba2;
+        text-decoration: none;
+        padding: 12px;
+        margin: 10px 0;
+        border-radius: 25px;
+        font-weight: bold;
+        transition: 0.32;
+    }
+    .btn:hover{
+        transform: scale(1.15);
+        background: rgb(192, 141, 141);
+    }
+    h1{
+        color: yellow;
+    }
+    p{
+        background-color: purple;
+        padding: 10px;
+        border-radius: 10px;
+    }
+    p:hover{
+        transform: scale(1.05);
+        background: green;
+    }
+</style>
+<body>
+   <div id="card">
+    <img src="" alt=""  class="profile-img">
+    <h1> Ton Nom</h1>
+    <p>Apprenti Développeur Web</p>
+    <a href="#" class="btn">Mon Portfolio</a> <br>
+    <a href="#" class="btn">Mon GitHub</a> <br>
+    <a href="#" class="btn">Me contacter</a>
+   </div>
+</body>
+</html>
